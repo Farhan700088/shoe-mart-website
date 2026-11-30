@@ -46,3 +46,11 @@ main{flex:1}
 .dot{width:8px;height:8px;border-radius:50%;background:#cbd5e1;cursor:pointer;transition:.15s}
 .dot.on{background:#64748b;transform:scale(1.2)}
 .wa{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:600;cursor:pointer}
+
+
+@media (min-width: 520px) {
+  body { background: #0f1117 !important; padding: 14px 0; }
+  #app { max-width: 430px !important; min-height: calc(100vh - 28px) !important; border-radius: 14px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.45) !important; }
+  .pg-bg { max-width: 430px !important; top: 14px !important; bottom: 14px !important; border-radius: 14px; }
+}
+
